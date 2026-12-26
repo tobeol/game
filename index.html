@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>커다란 토벌 받기</title><meta name="robots" content="noindex"><meta name="theme-color" content="#3b3260"><link rel="icon" href="../hero-180.png">
+<meta property="og:type" content="website"><meta property="og:title" content="커다란 토벌"><meta property="og:description" content="게임 받기 · 플레이 영상"><meta property="og:image" content="https://tobeol.github.io/game/card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<style>
+:root{--line:#49353a;--ink:#7b625c}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
+html{background:#7a5479;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--line);font:500 16px/1.6 'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;word-break:keep-all;background:radial-gradient(circle at 12% 90px,#fff6d8 0 1.5px,#0000 2.5px),radial-gradient(circle at 84% 60px,#fff6d8 0 2px,#0000 3px),radial-gradient(circle at 93% 260px,#fff6d8 0 1.2px,#0000 2px),radial-gradient(circle at 5% 330px,#fff6d8 0 1.2px,#0000 2px),radial-gradient(circle at 30% 34px,#fff6d8 0 1.2px,#0000 2px),radial-gradient(520px 420px at 50% 190px,#ffcf6a80,#0000),linear-gradient(#3b3260,#7a5479 1100px)}
+main{width:min(1060px,100%);margin:auto;display:grid;gap:22px;padding:calc(env(safe-area-inset-top,0px) + 22px) calc(env(safe-area-inset-right,0px) + 16px) calc(env(safe-area-inset-bottom,0px) + 26px) calc(env(safe-area-inset-left,0px) + 16px)}
+header{display:grid;justify-items:center;gap:8px;text-align:center;color:#fff8e6}header img{width:min(400px,80vw);height:auto;filter:drop-shadow(0 6px 14px #1c123899)}h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#ver{margin:0;font-size:17px;font-weight:700}#ver b{font-weight:800;color:#ffd76b}
+.ways{display:flex;flex-direction:column;gap:12px}
+.card{background:#fffdf2;border:3px solid var(--line);border-radius:22px;box-shadow:0 5px 0 var(--line)}
+summary{list-style:none;cursor:pointer;padding:13px 20px;font-size:17px;font-weight:800;text-align:center}summary::-webkit-details-marker{display:none}details[open]>summary{padding-bottom:0;font-size:20px;cursor:default;pointer-events:none}details:not([open]){background:#fffdf2d9;box-shadow:none}
+.in{display:grid;justify-items:center;gap:11px;padding:12px 20px 19px;text-align:center}.in p,.once p{margin:0;text-wrap:balance}
+.pc #phone,.phone #pc{order:2}
+.go{display:grid;place-items:center;min-width:240px;min-height:60px;padding:7px 34px;border-radius:99px;border:3px solid var(--line);background:linear-gradient(#ffe38c,#ffc84f);box-shadow:0 4px 0 var(--line);color:inherit;font-family:inherit;font-size:21px;font-weight:800;line-height:1.2;text-decoration:none;cursor:pointer;font-variant-numeric:tabular-nums}
+.go small{font-size:14px;font-weight:700;opacity:.8}.go:active{transform:translateY(4px);box-shadow:none}:is(.go,.link,summary,video):focus-visible{outline:3px solid #5b8df0;outline-offset:3px}
+.link{display:inline-grid;place-items:center;min-height:44px;padding:4px 20px;border:2px solid var(--line);border-radius:99px;background:#fff;box-shadow:0 3px 0 var(--line);color:inherit;font-size:15px;font-weight:700;text-decoration:none}.link:active{transform:translateY(3px);box-shadow:none}
+.films{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(430px,100%),1fr));gap:20px}.film{overflow:hidden}.film video{display:block;width:100%;aspect-ratio:16/9;background:#241a35;border-bottom:3px solid var(--line)}
+.film div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding:12px 16px 15px}h2{margin:0;font-size:19px;line-height:1.35;font-weight:800;letter-spacing:-.01em}.film h2 small{margin-left:.5em;font-size:14px;font-weight:600;color:var(--ink)}.link small{margin-left:.4em;font-weight:600;color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:20px;align-items:start}.once,.news{display:grid;gap:12px;padding:17px 20px 19px}
+.steps{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}.steps b{padding:7px 12px;border:2px solid var(--line);border-radius:13px;background:#fff6dc;font-weight:800;white-space:nowrap}.steps i{width:0;height:0;border:7px solid #0000;border-left:11px solid var(--line);border-right:0}
+.once p{font-size:14.500px;color:var(--ink)}ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}li{padding-left:20px;position:relative}li:before{content:'';position:absolute;left:3px;top:.62em;width:8px;height:8px;border-radius:50%;background:#ffc84f;border:1.500px solid var(--line)}
+footer{text-align:center;color:#fff8e6;font-size:14px;line-height:1.7}footer p{margin:0;text-wrap:balance}
+.bad{padding:9px 16px;border-radius:14px;background:#ffe9e2;color:#a83a3a;font-weight:700}
+</style></head>
+<body>
+<main id="shelf">
+<header><h1>치이카와 커다란 토벌 모험판</h1><img src="logo.webp" alt="" width="900" height="430"><p id="ver" hidden>새 버전 <b></b></p></header>
+<div class="ways">
+ <details class="card" id="phone"><summary>휴대폰</summary><div class="in" id="direct"><a class="go" href="../">휴대폰에서 하기</a><p>‘커다란 토벌’ 앱이 있으면<br>그 앱을 열어. 새 버전 버튼이 떠.</p><a class="link apple" href="iphone.webp">아이폰 설치법</a><a class="link droid" href="galaxy.webp">갤럭시 설치법</a></div>
+ <div class="in" id="byfile" hidden><button class="go save"><span>게임 받기</span><small></small></button><p class="bad" role="alert" hidden></p><p>다 받으면 ‘커다란 토벌’&#8288;을 열고 그 파일을 골라 줘.</p><a class="link" href="../">커다란 토벌 열기</a><a class="link apple" href="iphone-file.webp">아이폰 설치법</a><a class="link droid" href="galaxy-file.webp">갤럭시 설치법</a></div></details>
+ <details class="card" id="pc"><summary>컴퓨터</summary><div class="in"><button class="go save" id="save"><span>게임 받기</span><small></small></button><p class="bad" id="bad" role="alert" hidden></p><p>압축 풀고 ‘게임 시작’ 더블클릭. 기록과 허락은 그대로 이어져.</p></div></details>
+</div>
+<div class="films">
+ <section class="card film"><video controls playsinline preload="none" poster="play.jpg" src="play.mp4"></video><div><h2>플레이 영상<small></small></h2><a class="link" href="https://github.com/tobeol/game/releases/download/videos/play-high.mp4">고화질 받기<small></small></a></div></section>
+ <section class="card film"><video controls playsinline preload="none" poster="teaser.jpg" src="teaser.mp4"></video><div><h2>티저 영상<small></small></h2><a class="link" href="https://github.com/tobeol/game/releases/download/videos/teaser-high.mp4">고화질 받기<small></small></a></div></section>
+</div>
+<div class="two">
+ <section class="card once"><h2>처음 한 번만 허락</h2><div class="steps"><b>나온 번호 보내기</b><i></i><b>받은 코드 넣기</b></div><p>번호는 하따뚜이에게. 기기마다 한 번이면 돼.</p></section>
+ <section class="card news" hidden><h2></h2><ul></ul></section>
+</div>
+<footer><p>비공식 팬게임 · 비영리 목적 · 만든이 하따뚜이</p><p>캐릭터와 음악, 목소리의 권리는 원작자 나가노와 제작사에 있어.</p></footer>
+</main>
+<script>
+// The page with the files: https://tobeol.github.io/game/ (door/GAME.md). What changes with an edition stands in version.json; the zip lies here in pieces, because this place takes no big files
+const $=q=>document.querySelector(q),UA=navigator.userAgent,APPLE=/iPhone|iPad|iPod/.test(UA)||/Macintosh/.test(UA)&&navigator.maxTouchPoints>1,PHONE=APPLE||/Android/.test(UA),mb=n=>n>=1e6?Math.round(n/1e6)+'MB':'';
+document.documentElement.className=PHONE?'phone':'pc';$(PHONE?'#phone':'#pc').open=true;if(PHONE)document.querySelectorAll(APPLE?'.droid':'.apple').forEach(e=>e.hidden=true);
+let now=null,busy=false;const saves=[...document.querySelectorAll('.save')],word=(a,b='')=>saves.forEach(s=>{s.children[0].textContent=a;s.children[1].textContent=b}),bad=t=>document.querySelectorAll('.bad').forEach(e=>{e.textContent=t;e.hidden=!t});
+// the page for phones fetches the game by itself; as long as one stands there that cannot, a phone gets the file here and opens it there
+if(PHONE)fetch('../',{cache:'no-store'}).then(r=>r.text()).then(t=>{const file=!t.includes('getGame');$('#direct').hidden=file;$('#byfile').hidden=!file}).catch(()=>{});
+const load=async()=>{const r=await fetch('version.json',{cache:'no-store'});if(!r.ok)throw r.status;now=await r.json();$('#ver b').textContent=now.v;$('#ver').hidden=false;if(!busy)word('게임 받기',mb(now.size));
+ if(now.new?.length){$('.news h2').textContent=now.v+'에서 바뀐 것';$('.news ul').replaceChildren(...now.new.map(t=>{const l=document.createElement('li');l.textContent=t;return l}));$('.news').hidden=false}
+ document.querySelectorAll('.film').forEach((f,i)=>{const [long,size]=now.films?.[i]||[];f.querySelector('h2 small').textContent=long||'';f.querySelector('.link small').textContent=mb(size||0)})};
+load().catch(e=>console.warn('version.json: '+e));
+for(const s of saves)s.onclick=async()=>{
+ if(busy)return;busy=true;bad('');word('받는 중…','0%');const stop=new AbortController;let late=0,got=0;const alive=()=>{clearTimeout(late);late=setTimeout(()=>stop.abort(),20000)};
+ try{
+  if(!now)await load();const parts=[];
+  for(const n of now.zip){alive();const r=await fetch(n,{signal:stop.signal});if(!r.ok)throw r.status;for(const read=r.body.getReader();;){const {done,value}=await read.read();alive();if(done)break;parts.push(value);got+=value.length;word('받는 중…',Math.min(99,Math.floor(got/now.size*100))+'%')}}
+  if(got!==now.size)throw 'cut';const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(parts,{type:'application/zip'}));a.download='커다란 토벌 '+now.v+'.zip';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);word('받았어!','다운로드 폴더를 열어 봐')
+ }catch(e){console.warn('not fetched: '+e);word('게임 받기',mb(now?.size));bad('받지 못했어. 인터넷을 확인하고 다시 눌러 줘!')}
+ clearTimeout(late);busy=false
+};
+const V=[...document.querySelectorAll('video')];for(const v of V)v.onplay=()=>V.forEach(o=>o===v||o.pause());
+</script></body></html>
