@@ -35,8 +35,8 @@ footer{text-align:center;color:#fff8e6;font-size:14px;line-height:1.7}footer p{m
  <details class="card" id="pc"><summary>컴퓨터</summary><div class="in"><button class="go save" id="save"><span>게임 받기</span><small></small></button><p class="bad" id="bad" role="alert" hidden></p><p>압축 풀고 ‘게임 시작’ 더블클릭. 기록과 허락은 그대로 이어져.</p></div></details>
 </div>
 <div class="films">
- <section class="card film"><video controls playsinline preload="none" poster="play.jpg" src="play.mp4"></video><div><h2>플레이 영상<small></small></h2><a class="link" href="https://github.com/tobeol/game/releases/download/videos/play-high.mp4">고화질 받기<small></small></a></div></section>
- <section class="card film"><video controls playsinline preload="none" poster="teaser.jpg" src="teaser.mp4"></video><div><h2>티저 영상<small></small></h2><a class="link" href="https://github.com/tobeol/game/releases/download/videos/teaser-high.mp4">고화질 받기<small></small></a></div></section>
+ <section class="card film" data-film="1"><video controls playsinline preload="none" poster="teaser.jpg" src="teaser.mp4"></video><div><h2>티저 영상<small></small></h2><a class="link" href="https://github.com/tobeol/game/releases/download/videos/teaser-high.mp4">고화질 받기<small></small></a></div></section>
+ <section class="card film" data-film="0"><video controls playsinline preload="none" poster="play.jpg" src="play.mp4"></video><div><h2>플레이 영상<small></small></h2><a class="link" href="https://github.com/tobeol/game/releases/download/videos/play-high.mp4">고화질 받기<small></small></a></div></section>
 </div>
 <div class="two">
  <section class="card once"><h2>처음 한 번만 허락</h2><div class="steps"><b>나온 번호 보내기</b><i></i><b>받은 코드 넣기</b></div><p>번호는 하따뚜이에게. 기기마다 한 번이면 돼.</p></section>
@@ -53,7 +53,7 @@ let now=null,busy=false;const saves=[...document.querySelectorAll('.save')],word
 if(PHONE)fetch('../',{cache:'no-store'}).then(r=>r.text()).then(t=>{const file=!t.includes('getGame');$('#direct').hidden=file;$('#byfile').hidden=!file}).catch(()=>{});
 const load=async()=>{const r=await fetch('version.json',{cache:'no-store'});if(!r.ok)throw r.status;now=await r.json();$('#ver b').textContent=now.v;$('#ver').hidden=false;if(!busy)word('게임 받기',mb(now.size));
  if(now.new?.length){$('.news h2').textContent=now.v+'에서 바뀐 것';$('.news ul').replaceChildren(...now.new.map(t=>{const l=document.createElement('li');l.textContent=t;return l}));$('.news').hidden=false}
- document.querySelectorAll('.film').forEach((f,i)=>{const [long,size]=now.films?.[i]||[];f.querySelector('h2 small').textContent=long||'';f.querySelector('.link small').textContent=mb(size||0)})};
+ document.querySelectorAll('.film').forEach(f=>{const [long,size]=now.films?.[f.dataset.film]||[];f.querySelector('h2 small').textContent=long||'';f.querySelector('.link small').textContent=mb(size||0)})};
 load().catch(e=>console.warn('version.json: '+e));
 for(const s of saves)s.onclick=async()=>{
  if(busy)return;busy=true;bad('');word('받는 중…','0%');const stop=new AbortController;let late=0,got=0;const alive=()=>{clearTimeout(late);late=setTimeout(()=>stop.abort(),20000)};
